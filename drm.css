@@ -1,0 +1,204 @@
+ body{
+font-family: sans-serif;
+background: 
+radial-gradient(black 15%, transparent 16%) 0 0,
+radial-gradient(black 15%, transparent 16%) 8px 8px,
+radial-gradient(rgba(255,255,255,0.1) 15%,
+transparent 20%) 0 1px,
+radial-gradient(rgba(255,255,255,0.1) 15%, transparent 20%) 8px 9px;
+background-color: #282828;
+background-size:16px 16px;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+ }
+
+ body::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(transparent, #000);
+ }
+
+.drumkit{
+    position: relative;
+    height: 40vw;
+}
+
+.drumkit > div{
+    position: absolute;
+    border-radius: 50%;
+    font-size: 2vw;
+    font-weight: 600;
+    letter-spacing: 2px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+    user-select: none;
+
+}
+
+
+.drumkit > div::after{
+ content:"";
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ border-radius: 50%;
+}
+
+.drumkit > div,
+.drumkit > div::after{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kick{
+    background-image: radial-gradient(#444, #111);
+    width: 17vw;
+    height: 17vw;
+    border: 5px #a26c43 solid;
+    bottom: 3em;
+}
+
+.drumkit .kick::after{
+    content: "KICK";
+    background-color: #505050;
+    width: 50%;
+    height: 50%;
+    border-radius: 50%;
+    z-index: 0;
+    color: #fff;
+}
+
+.kick-1 {
+ left: calc(50% - 10vw);
+ transform: translate(-50%);
+}
+
+.kick-2 {
+    right: calc(50% - 10vw);
+    transform: translate(50%);
+}
+
+.snare{
+    bottom: 7em;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12vw;
+    height: 12vw;
+    background-image: linear-gradient(
+        #7c7c7c 0%,
+        #eee 50%,
+        #eee 60%,
+        #ccc 70%
+    );
+    z-index: 1;
+
+}
+
+.snare::after{
+    border: 2px #111 solid;
+    width: 95%;
+    height: 95%;
+    background-color: #dfdfdf;
+    z-index: -1;
+}
+
+.tom{
+    border: 4px #ffab6b solid;
+    background-color: rgba(255,255,255,0.4);
+    z-index: 2;
+}
+
+.tom::after{
+    width: 50%;
+    height: 50%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.tom1{
+    width: 7vw;
+    height: 7vw;
+    bottom: 11.5em;
+    right: calc(50% + 4em);
+}
+
+.tom2{
+     width: 9vw;
+    height: 9vw;
+    bottom: 13em;
+    right: calc(50% - 1em);
+}
+
+.tom3{
+     width: 11vw;
+    height: 11vw;
+    bottom: 12em;
+    left: calc(50% + 1.5em);
+}
+
+.cymbal{
+    background-color: #a46944;
+    background-image: radial-gradient(
+        circle,
+        #000 0,
+        #000 2%,
+        rgba(50,30,21,0.75) 0,
+        rgba(30,50,21,0.75) 24%,
+        rgba(255,255,255,0) 24%),
+        conic-gradient(
+            rgba(255,255,255,0.45) 0,
+            rgba(255,255,255,0.15) 5%,
+            rgba(255,255,255,0.75) 18%,
+            rgba(255,255,255,0.35) 34%,
+            rgba(255,255,255,0.73) 42%,
+            rgba(255,255,255,0.45) 46%,
+            rgba(255,255,255,0.15) 56%,
+            rgba(255,255,255,0.45) 64%,
+            rgba(255,255,255,0.75) 72%,
+            rgba(255,255,255,0.15) 81%,
+            rgba(255,255,255,0.3) 84%,
+            rgba(255,255,255,0.75) 90%,
+            rgba(255,255,255,0.75) 95%,
+            rgba(255,255,255,0.45) 98%,
+            rgba(255,255,255,0.5) 100%);
+            background-blend-mode: overlay;
+            z-index: 3;
+}
+
+.cymbal::after{
+    width: 5%;
+    height: 5%;
+    background-color: #3a3939;
+    border: 3px #000 solid;
+}
+
+.hihat{
+    width: 10vw;
+    height: 10vw;
+    bottom: 5em;
+    left: calc(50% + 8em);
+}
+
+.crash1{
+    width: 11vw;
+    height: 11vw;
+    bottom: 11em;
+    left: calc(50% + 7.5em);
+}
+
+.crash2{
+    width: 12vw;
+    height: 12vw;
+    bottom: 10em;
+    right: calc(50% + 8em);
+}
+
+.drum-active{
+    opacity: 0.5;
+}

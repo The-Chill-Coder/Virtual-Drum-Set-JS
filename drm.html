@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="drm.css"></link>
+    <title>Drum Kit game</title>
+ </head>
+ <body>
+    <div class="drumkit">
+        <div class="drum kick kick-1" data-note="kick"></div>
+        <div class="drum kick kick-2" data-note="kick2"></div>
+        <div class="drum snare" data-note="snare">SNARE</div>
+        <div class="drum cymbal hihat" data-note="hihat"></div>
+        <div class="drum tom tom1" data-note="tom1"></div>
+        <div class="drum tom tom2" data-note="tom2"></div>
+        <div class="drum tom tom3" data-note="tom3"></div>
+        <div class="drum cymbal crash1" data-note="crash1"></div>
+         <div class="drum cymbal crash2" data-note="crash2"></div>
+    </div>
+    <audio id="kick" src="sounds/kick.wav" hidden preload="auto"></audio>
+    <audio id="kick2" src="sounds/kick.wav" hidden preload="auto"></audio>
+    <audio id="snare" src="sounds/snare.wav" hidden preload="auto"></audio>
+    <audio id="hihat" src="sounds/hihat.wav" hidden preload="auto"></audio>
+    <audio id="tom1" src="sounds/tom1.wav" hidden preload="auto"></audio>
+    <audio id="tom2" src="sounds/tom2.wav" hidden preload="auto"></audio>
+    <audio id="tom3" src="sounds/tom3.wav" hidden preload="auto"></audio>
+    <audio id="crash1" src="sounds/crash1.wav" hidden preload="auto"></audio>
+    <audio id="crash2" src="sounds/crash2.wav" hidden preload="auto"></audio>
+
+    <script src="drm.js "></script>
+ </body>
+</html>
